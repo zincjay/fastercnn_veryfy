@@ -1,0 +1,20 @@
+
+1  引言 (4号黑体)
+简述主题，描述本组主题是什么问题。简述所讲述论文发表之前，这个问题的主流方法是什么，其中存在的不足是什么。引言最后说明后文结构。如：报告后文的结构组织如下：第二部分，简述论文RAFT: Recurrent All-Pairs Field Transforms for Optical Flow，其出处为ECCV2020。报告第三部分小组的代码实现与结果对比分析。以此类推。。（小4号宋体，Times New Roman） 
+2  论文内容简述 
+3  论文实现过程、结果与定量分析
+（在这一部分阐述代码实现、调试以及自己实现的实验结果，并根据论文论述，对本组实现的实验结果做定量分析。如有各方法的横向、纵向对比，也请放在这里。图、表的格式等按论文要求）
+4  结论 
+5  组内分工情况
+参考文献 （按照标准格式，标的参考文献，前文要有引用）
+[1] 黄琰, 李岩, 俞建成, 等. AUV 智能化现状与发展趋势[J]. 机器人, 2020, 42(2): 215-231.
+[2] WANG Y, TANG C, WANG S, et al. Target tracking control of a biomimetic underwater vehicle through deep reinforcement learning[J/OL]. IEEE transactions on Neural Networks and Learning Systems (TNNLS) (Early Access), 2021. https://doi.org/10.1109/TNNLS.2021.3054402.
+[3] WANG R, WANG S, WANG Y, et al. Development and motion control of biomimetic underwater robots: A survey[J]. IEEE Transactions on Systems, Man, and Cybernetics: Systems,2022, 52(2): 833-844.
+[4] KATIJA K, ROBERTS P L, DANIELS J, et al. Visual tracking of deepwater animals using machine learning-controlled robotic underwater vehicles[C]//Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV). 2021: 860-869.
+[5] CAI M, WANG Y, WANG S, et al. Grasping marine products with hybrid-driven underwater vehicle-manipulator system[J]. IEEE Transactions on Automation Science and Engineering, 2020, 17(3): 1443-1454.
+ 
+报告
+本课程希望通过这样一个实践的过程，深刻了解、体会课堂上讲解的内容；对于计算机视觉中一个实际的项目的实现过程有一个具体的认识。
+项目的报告是进行项目设计的重要环节之一。只有项目做得好，才有可能写出好报告。但是代码写得好，项目做得好，不代表报告写得好。写作的过程是一个表达的过程。在一份报告或一篇论文中，表达是如此的重要，它有时占据了50%的分量。因为，即使你做出了优秀的工作，没有好的表达，别人不可能理解你的思想、工作。 写作是整理你的研究、实验工作的过程，是一个总结的过程，我们往往在写作的过程中，发现了一些新的东西，或发现了我们研究、实验中不够的地方。
+写作的基本要求就是实事求是（如实描述自己的研究、实验工作）、逻辑清楚、语句通顺、没有错别字、行文图表参考文献等报告中的逐项符合写作规范（参考高水平期刊与会议）。切忌图表没有图例，表头。切忌只复制粘贴论文代码，而不介绍算法流程逻辑。
+写作的高要求：简捷（不要罗嗦）、有逻辑、清楚、生动地表达你的思想。需要考虑先写什么，后写什么。如何写。需要什么图、表从而能更清楚的表达。
